@@ -1,0 +1,20 @@
+bin/
+obj/
+.vs/
+.idea/
+.cr/
+*.user
+TestResults/
+coverage/
+
+# Local data and secrets. This repository is public.
+.localdata/
+appsettings.*.local.json
+*.pfx
+*.pem
+*.key
+.env*
+!.env.example
+
+# The web build is added when the service is packaged.
+src/BugStencil.Api/wwwroot/

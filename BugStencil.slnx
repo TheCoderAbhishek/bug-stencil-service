@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BugStencil.Api/BugStencil.Api.csproj" />
+    <Project Path="src/BugStencil.Application/BugStencil.Application.csproj" />
+    <Project Path="src/BugStencil.Domain/BugStencil.Domain.csproj" />
+    <Project Path="src/BugStencil.Infrastructure/BugStencil.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BugStencil.Api.Tests/BugStencil.Api.Tests.csproj" />
+    <Project Path="tests/BugStencil.Application.Tests/BugStencil.Application.Tests.csproj" />
+    <Project Path="tests/BugStencil.Architecture.Tests/BugStencil.Architecture.Tests.csproj" />
+    <Project Path="tests/BugStencil.Domain.Tests/BugStencil.Domain.Tests.csproj" />
+    <Project Path="tests/BugStencil.Infrastructure.Tests/BugStencil.Infrastructure.Tests.csproj" />
+  </Folder>
+</Solution>
