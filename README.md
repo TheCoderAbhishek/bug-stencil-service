@@ -1,5 +1,7 @@
 # BugStencil service
 
+**[Open the live BugStencil app](https://bug-stencil.aridentris.com)**
+
 The backend of BugStencil. A client opens a private link and describes a bug. A developer reads the report and
 tracks its status. The service gives each report a quality score from 0 to 100.
 
